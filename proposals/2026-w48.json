@@ -63,5 +63,10 @@
       "reasoning": "Trending on TikTok in November 2026 using a slowed Jersey Club track, this challenge works for friend groups because the gap between the person who knows the moves and everyone else is what makes the footage worth watching."
     }
   ],
-  "pick": null
+  "pick": {
+    "n": 1,
+    "source": "fallback",
+    "overrides": {},
+    "at": "2026-11-22T19:24:15.937Z"
+  }
 }
