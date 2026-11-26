@@ -1,0 +1,67 @@
+{
+  "weekId": "2026-w49",
+  "weekOf": "2026-11-30",
+  "proposals": [
+    {
+      "n": 1,
+      "batch": 1,
+      "createdAt": "2026-11-26T20:39:23.797Z",
+      "title": "The You're Under Arrest Challenge",
+      "description": "Learn a short sequence from ILLIT's chorus: toss a cap off your head, do a quick inward-outward knee shake, blow a whistle, and finish with a finger gun aimed straight at the camera. One person goes, then immediately 'arrests' the next person, who runs their own version and passes it on down the line. Set up your phone in a fixed spot, hit record, and add ILLIT's official 'You're Under Arrest' audio when you post so your clip lands with everyone else's. The knee shake is the part that gets people. It looks simple until you're the one on camera.",
+      "category": "both",
+      "difficulty": "medium",
+      "emoji": "🚔",
+      "trendSource": "TikTok",
+      "players": "2+",
+      "timeEstimate": "15-20 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=You%27re%20Under%20Arrest%20challenge%20ILLIT",
+      "reasoning": "ILLIT's official challenge dropped on TikTok on October 18, 2026 and hit millions of views within a day; it's been tracked as a top-five trending format on both TikTok and Instagram Reels through late November 2026."
+    },
+    {
+      "n": 2,
+      "batch": 1,
+      "createdAt": "2026-11-26T20:39:23.797Z",
+      "title": "The First to React Loses Challenge",
+      "description": "Two people sit or stand facing each other, close enough that you're in each other's space. One of you does whatever it takes to get a reaction out of the other: a sudden move, a weird sound, an unexpected face. The other keeps a completely straight expression. First one to flinch, blink hard, or crack loses the round. Film it in a fixed wide shot so both of you are in frame, because the best part of the clip is usually whoever breaks first not realizing they've already lost.",
+      "category": "both",
+      "difficulty": "easy",
+      "emoji": "😐",
+      "trendSource": "Instagram Reels",
+      "players": "2",
+      "timeEstimate": "10-15 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=first%20to%20react%20loses%20challenge",
+      "reasoning": "Virlo's real-time Instagram tracking named 'First to react loses challenge' the number one rising Reels trend for the week of November 23, 2026, with 11 creators actively posting it."
+    },
+    {
+      "n": 3,
+      "batch": 1,
+      "createdAt": "2026-11-26T20:39:23.797Z",
+      "title": "The Blindfold Happy Challenge",
+      "description": "One person puts on a blindfold, then someone hands them a plastic bottle and sets a pan or bowl on the floor in front of them. Their job is to tap the pan in time with 'If You're Happy and You Know It,' purely by ear, with no sense of where the floor actually is. Everyone else counts how many beats they land cleanly. Swap in and try to beat the previous score. The floor is usually not where the blindfolded person thinks it is, so warn them first.",
+      "category": "both",
+      "difficulty": "easy",
+      "emoji": "🥁",
+      "trendSource": "Instagram Reels",
+      "players": "2+",
+      "timeEstimate": "15-20 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=blindfold%20happy%20and%20you%20know%20it%20challenge",
+      "reasoning": "Virlo's November 25, 2026 Instagram trend data listed the 'Blindfold If You're Happy and You Know It challenge' as the second-highest trending Reels format that week, with 32 creators posting it."
+    },
+    {
+      "n": 4,
+      "batch": 1,
+      "createdAt": "2026-11-26T20:39:23.797Z",
+      "title": "The Switch Phones Challenge",
+      "description": "Hand your partner your unlocked phone and take theirs at the same time. Sixty seconds, no rules about what they can look at. Search history, photos, notes, DMs, all fair game. Set a timer so the countdown is visible to both of you, and film each other's faces in a split screen the whole way through. When the minute's up, you each have to explain one thing you saw. Whoever goes quietest has the most to answer for.",
+      "category": "couple",
+      "difficulty": "easy",
+      "emoji": "📱",
+      "trendSource": "TikTok",
+      "players": "2",
+      "timeEstimate": "10-15 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=switch%20phones%20challenge%20couple",
+      "reasoning": "The Switch Phones Challenge has seen a documented 2026 revival with the added split-screen format, making it a fresh take that's circulating on TikTok couple content throughout this year and distinct enough from prior iterations to register as a new trend."
+    }
+  ],
+  "pick": null
+}
