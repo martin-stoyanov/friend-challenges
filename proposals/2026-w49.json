@@ -63,5 +63,10 @@
       "reasoning": "The Switch Phones Challenge has seen a documented 2026 revival with the added split-screen format, making it a fresh take that's circulating on TikTok couple content throughout this year and distinct enough from prior iterations to register as a new trend."
     }
   ],
-  "pick": null
+  "pick": {
+    "n": 1,
+    "source": "fallback",
+    "overrides": {},
+    "at": "2026-11-29T20:19:20.516Z"
+  }
 }
