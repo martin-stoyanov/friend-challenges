@@ -1,0 +1,67 @@
+{
+  "weekId": "2026-w50",
+  "weekOf": "2026-12-07",
+  "proposals": [
+    {
+      "n": 1,
+      "batch": 1,
+      "createdAt": "2026-12-04T07:27:55.594Z",
+      "title": "The Kung Fu Fighting Bottle Stack Challenge",
+      "description": "Stack a tower of water bottles, one on top of the other, and take turns trying to kick the top bottle off without knocking the rest over. Before each kick, you have to hold a full dramatic kung fu pose to \"Everybody Was Kung Fu Fighting\". No pose, no kick. Film the whole sequence from the side so the tower and the kicker are both in frame. The bottles will go flying eventually, and whoever sends the most crashing down in a single kick loses the round. Your floor is at risk.",
+      "category": "both",
+      "difficulty": "medium",
+      "emoji": "🥋",
+      "trendSource": "TikTok, then Instagram Reels",
+      "players": "2+",
+      "timeEstimate": "15-20 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=kung%20fu%20fighting%20bottle%20stack%20challenge",
+      "reasoning": "The Kung Fu Fighting Bottle Stack is confirmed as one of the top TikTok trends in December 2026 and has already crossed over to Instagram Reels, with new videos posting daily from families, friends, and couples."
+    },
+    {
+      "n": 2,
+      "batch": 1,
+      "createdAt": "2026-12-04T07:27:55.594Z",
+      "title": "The Cracking Every Time We Agree Challenge",
+      "description": "Sit across from each other and have one person read out statements. Anything from opinions to confessions works. Every time you both react the same way or say the same thing at the same time, you have to keep a straight face and not laugh. Someone films the whole thing. It sounds manageable until you're four statements in and you both say \"oh no\" in unison and one of you absolutely loses it. The person who cracks first the most times is the loser.",
+      "category": "both",
+      "difficulty": "easy",
+      "emoji": "😶",
+      "trendSource": "TikTok",
+      "players": "2+",
+      "timeEstimate": "10-15 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=cracking%20every%20time%20we%20agree%20challenge",
+      "reasoning": "This challenge has 62M+ views across tracked TikTok videos and recently resurged with a new variation, making it one of the highest-performing friend and couple formats on the platform right now."
+    },
+    {
+      "n": 3,
+      "batch": 1,
+      "createdAt": "2026-12-04T07:27:55.594Z",
+      "title": "The Switch Phones Challenge",
+      "description": "Hand your unlocked phone to your partner at the same time they hand theirs to you. You each get 60 seconds to look at anything: search history, DMs, the notes app, photos. Film each other's faces in split screen the whole time. No hiding the phone, no deleting anything beforehand, and no explaining what they find until the timer's up. Sixty seconds. What comes out of that is the actual content.",
+      "category": "couple",
+      "difficulty": "easy",
+      "emoji": "📱",
+      "trendSource": "TikTok",
+      "players": "2",
+      "timeEstimate": "10-15 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=switch%20phones%20challenge%20couple",
+      "reasoning": "The simultaneous phone-swap format with split-screen reactions is called out as a 2026-specific twist on a classic couple challenge, driving strong engagement because the unfiltered reactions are what people come back to watch."
+    },
+    {
+      "n": 4,
+      "batch": 1,
+      "createdAt": "2026-12-04T07:27:55.594Z",
+      "title": "The Shoulder Carry Mirror Selfie Challenge",
+      "description": "One person hoists the other fully over their shoulder, then walks up to a mirror and takes a selfie together while a rhythmic audio track plays. The person being carried has to keep their arm out toward the mirror like they mean it. Switching who carries who is the second half of the video, and that's usually where things go sideways. Stand near something soft.",
+      "category": "both",
+      "difficulty": "medium",
+      "emoji": "🪞",
+      "trendSource": "TikTok",
+      "players": "2",
+      "timeEstimate": "10-15 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=shoulder%20carry%20mirror%20selfie%20challenge",
+      "reasoning": "This format is listed as a peaking trend in Virlo's December 2, 2026 weekly tracker, with the combination of physical comedy and a visual mirror payoff making it well-suited for short-form video."
+    }
+  ],
+  "pick": null
+}
