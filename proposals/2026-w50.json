@@ -63,5 +63,10 @@
       "reasoning": "This format is listed as a peaking trend in Virlo's December 2, 2026 weekly tracker, with the combination of physical comedy and a visual mirror payoff making it well-suited for short-form video."
     }
   ],
-  "pick": null
+  "pick": {
+    "n": 1,
+    "source": "fallback",
+    "overrides": {},
+    "at": "2026-12-06T20:16:44.356Z"
+  }
 }
