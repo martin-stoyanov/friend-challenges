@@ -1,0 +1,67 @@
+{
+  "weekId": "2026-w51",
+  "weekOf": "2026-12-14",
+  "proposals": [
+    {
+      "n": 1,
+      "batch": 1,
+      "createdAt": "2026-12-11T04:55:41.572Z",
+      "title": "The Shoulder Carry Mirror Selfie Challenge",
+      "description": "One person hoists their partner or friend over their shoulder, fireman-carry style, while both of you face a mirror with your phone ready. You've got to snap or record the selfie while the person on top keeps a straight face and the one doing the carrying doesn't drop them. The audio cue matters: most people time the shot to a specific beat in whatever rhythmic track is trending that week, so queue it up before you pick anyone up. Start the music first. Fair warning, the floor is a real possibility if you're on hardwood.",
+      "category": "both",
+      "difficulty": "medium",
+      "emoji": "🪞",
+      "trendSource": "TikTok",
+      "players": "2",
+      "timeEstimate": "10-15 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=shoulder%20carry%20mirror%20selfie%20challenge",
+      "reasoning": "Spotted this week on virlo.ai's Dec 10, 2026 TikTok trends roundup, with multiple creators posting versions of the shoulder carry mirror selfie to rhythmic audio. It's a fresh visual format that works for couples and friend groups equally."
+    },
+    {
+      "n": 2,
+      "batch": 1,
+      "createdAt": "2026-12-11T04:55:41.572Z",
+      "title": "The I Knew It I Knew You Dance Challenge",
+      "description": "Two people start back-to-back, bump into each other, and then break into a short coordinated dance to Taylor Swift's 'I Knew It, I Knew You' from Toy Story 5. The move sequence is short enough to learn in a few run-throughs, but the bump-and-turn transition is what everyone's filming for. Timing it cleanly takes a couple of tries. Record yourselves learning it once, then again when you've actually got it. The gap between those two clips is usually the best part.",
+      "category": "both",
+      "difficulty": "medium",
+      "emoji": "🤠",
+      "trendSource": "TikTok, Instagram Reels",
+      "players": "2",
+      "timeEstimate": "15-20 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=i%20knew%20it%20i%20knew%20you%20dance%20challenge",
+      "reasoning": "The 'I Knew It, I Knew You' dance trend has been circulating on TikTok and Instagram Reels since the song's release, with socialbee.com's December 3, 2026 update noting it as a playful two-person dance challenge actively trending that week."
+    },
+    {
+      "n": 3,
+      "batch": 1,
+      "createdAt": "2026-12-11T04:55:41.572Z",
+      "title": "The Switch Phones Challenge",
+      "description": "Hand your unlocked phone to your partner at the same time they hand you theirs, and you both get sixty seconds to look at anything: search history, DMs, the notes app, photos. The 2026 format records both of your faces in split-screen the whole time, so whatever crosses your face is on camera. Set the timer before you swap, hit record on something that can capture both of you, then go. Whoever looks least panicked wins, sort of.",
+      "category": "couple",
+      "difficulty": "easy",
+      "emoji": "📱",
+      "trendSource": "TikTok",
+      "players": "2",
+      "timeEstimate": "10-15 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=switch%20phones%20challenge%20couple%20split%20screen",
+      "reasoning": "Documented as a trending 2026 couples format on lovebae.app's TikTok couple trends guide, with the split-screen simultaneous swap being specifically called out as the current iteration driving new videos."
+    },
+    {
+      "n": 4,
+      "batch": 1,
+      "createdAt": "2026-12-11T04:55:41.572Z",
+      "title": "The Headstand & Push-Up Challenge",
+      "description": "One person does a headstand while the other does push-ups next to them. You're trying to hold your positions at the same time and match each other's pace, which sounds manageable until the headstand person starts wobbling. Clear a soft surface first, because this one has a landing problem. Film it from the side so both of you are in frame. The moment one person gives out while the other keeps going is what everyone's posting. You can try it solo first to warm up, but the side-by-side version is what's going viral.",
+      "category": "both",
+      "difficulty": "hard",
+      "emoji": "🤸",
+      "trendSource": "TikTok, Instagram Reels",
+      "players": "2+",
+      "timeEstimate": "15-20 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=headstand%20pushup%20calisthenics%20challenge",
+      "reasoning": "Confirmed fresh and actively trending as of December 9, 2026 on virlo.ai, with 177 creators posting it that week alone and top videos from @saba.egrt and @_neesthabeast each pulling over 1 million views."
+    }
+  ],
+  "pick": null
+}
