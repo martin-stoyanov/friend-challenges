@@ -63,5 +63,10 @@
       "reasoning": "Confirmed fresh and actively trending as of December 9, 2026 on virlo.ai, with 177 creators posting it that week alone and top videos from @saba.egrt and @_neesthabeast each pulling over 1 million views."
     }
   ],
-  "pick": null
+  "pick": {
+    "n": 1,
+    "source": "fallback",
+    "overrides": {},
+    "at": "2026-12-14T03:39:04.326Z"
+  }
 }
