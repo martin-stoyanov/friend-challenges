@@ -1,0 +1,67 @@
+{
+  "weekId": "2026-w52",
+  "weekOf": "2026-12-21",
+  "proposals": [
+    {
+      "n": 1,
+      "batch": 1,
+      "createdAt": "2026-12-17T17:24:54.350Z",
+      "title": "The Copy the Monkey Challenge",
+      "description": "Toss a stuffed monkey, or an Elf on the Shelf if it's the only thing you've got, and whatever pose it lands in, everyone has to copy it exactly. No editing, no do-overs. You freeze in that position while someone films the room. The chaos is in the landing. One person usually gets an arm behind their head at a terrible angle, and the group has to hold that until the clip ends.",
+      "category": "both",
+      "difficulty": "easy",
+      "emoji": "🐒",
+      "trendSource": "TikTok, crossed over to Instagram Reels",
+      "players": "3+",
+      "timeEstimate": "10-15 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=copy%20the%20monkey%20challenge",
+      "reasoning": "The Copy the Monkey Challenge is confirmed as the top TikTok trend this week (December 2026) and has crossed over to Instagram Reels, with sports teams, families, and friend groups posting new versions daily. It's genuinely distinct from anything on the exclusion list and works for any group size."
+    },
+    {
+      "n": 2,
+      "batch": 1,
+      "createdAt": "2026-12-17T17:24:54.350Z",
+      "title": "The Walk In Challenge",
+      "description": "One of you sets up a phone to film the other doing something completely ordinary: cooking, working, zoning out on the couch. Then walk back in wearing something they would not expect. Their own clothes, a full costume, or dressed for a formal event on a random Tuesday. You're not telling them anything. Keep the camera rolling until they actually register what they're seeing.",
+      "category": "couple",
+      "difficulty": "easy",
+      "emoji": "🚪",
+      "trendSource": "TikTok",
+      "players": "2",
+      "timeEstimate": "10-15 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=walk%20in%20wearing%20challenge%20couple",
+      "reasoning": "The Walk In trend is documented as an actively circulating TikTok couple format in 2026, with multiple high-performing versions involving surprise outfit reveals and genuine unscripted reactions. It fills the couple slot and uses a completely different mechanic from anything on the exclusion list."
+    },
+    {
+      "n": 3,
+      "batch": 1,
+      "createdAt": "2026-12-17T17:24:54.350Z",
+      "title": "The Chipmunks Dance Challenge",
+      "description": "Three of you stand in a row to a sped-up chipmunk-voiced edit of 'You Spin Me Round (Like a Record).' The person in the middle starts a step ahead. On the beat, you hop, swap places, and each person takes a turn at the front while the other two hold the back line. Every person gets a solo moment up close to the camera before the rotation starts again. Pick your position wisely. The comments will decide who is Alvin, who is Simon, and who is Theodore.",
+      "category": "friend",
+      "difficulty": "medium",
+      "emoji": "🐿️",
+      "trendSource": "TikTok",
+      "players": "3",
+      "timeEstimate": "15-20 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=chipmunk%20dance%20challenge%20trio",
+      "reasoning": "The Chipmunks Dance took off in October 2026 and is still charting on TikTok's daily trend tracker as of December 16, 2026 at 575 videos per day. It's a friend-group-specific challenge with a fixed three-person mechanic that's genuinely different from every challenge on the exclusion list."
+    },
+    {
+      "n": 4,
+      "batch": 1,
+      "createdAt": "2026-12-17T17:24:54.350Z",
+      "title": "The ChatGPT Wrapped Challenge",
+      "description": "Each of you opens ChatGPT and asks it to build a Spotify Wrapped-style recap of your year from your conversation history: your most-discussed topics, your personality as it reads you, and predictions for next year. Screenshot the results. Don't edit them. Read them out loud to the group one at a time. The person whose recap is most accurate loses, because it means the AI has figured them out. Post the screenshots side by side so viewers can judge for themselves.",
+      "category": "both",
+      "difficulty": "easy",
+      "emoji": "🤖",
+      "trendSource": "Instagram Reels, TikTok",
+      "players": "2+",
+      "timeEstimate": "15-20 min",
+      "exampleUrl": "https://www.tiktok.com/search?q=chatgpt%20wrapped%20challenge%202026",
+      "reasoning": "The ChatGPT Wrapped format is confirmed trending on Instagram Reels in December 2026, spotted by Later and SocialPilot in the week of December 11. It's a different mechanic from the ChatGPT Script Challenge on the exclusion list — that one generates fictional dialogue, while this one generates a personal AI-generated self-portrait from real data."
+    }
+  ],
+  "pick": null
+}
